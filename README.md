@@ -8,6 +8,25 @@ DATA404 Multimodal Machine Learning final project at Vidyashilp University. The 
 - **Dataset:** [BBBD paper](https://doi.org/10.1038/s41597-026-07215-1) and [Zenodo release](https://zenodo.org/records/19241964)
 - **Preregistration:** [frozen protocol](https://github.com/pbhatt0022/bbbd_mml/blob/prereg-v1/docs/preregistration.md)
 
+
+
+## Repository structure
+
+```text
+bbbd_mml/
+├── docs/          # Preregistration, decision/inference logs, methods plan, and run registry
+├── notebooks/     # Numbered workflow notebooks (00_inventory through 60_classical_models)
+├── results/       # Registered run outputs (R-001 to R-012), exclusions.csv, and frozen folds.json
+├── scripts/       # Utility and execution scripts
+├── src/bbbd/      # Core library modules (io, eye, ecg, eeg, resp, features, cv, isc, models_dl, runlog, stats)
+├── tests/         # Automated pytest suite
+├── config.yaml    # Dataset paths and analysis parameters
+└── pyproject.toml # Package metadata and dependencies
+```
+
+
+
+
 ## Evidence and current scope
 
 | Work | Where to look | Status |
